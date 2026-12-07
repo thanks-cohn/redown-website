@@ -31,3 +31,6 @@ Cloudflare Pages, main branch, root output, no build command. Keep the Microsoft
 Official requirements: https://support.google.com/cloud/answer/13464321 ; https://developers.google.com/workspace/drive/api/guides/api-specific-auth ; https://developer.chrome.com/docs/webstore/program-policies ; https://developer.chrome.com/docs/webstore/cws-dashboard-privacy ; https://learn.microsoft.com/en-us/entra/identity-platform/publisher-verification-overview .
 
 Website changes do not grant approval. No verified domain, email, publisher badge, actual reviewer recording or submission is asserted by this documentation.
+
+## Deployment consistency
+The new homepage had been served with stale CSS in an owner screenshot. Use a new immutable stylesheet/script filename when modifying layout and markup together. Preserve older asset filenames for cached HTML. Explicit SVG width/height bounds protect against unstyled oversized artwork. Verify exact public CSS/HTML revision and real desktop/mobile rendering before acceptance.
