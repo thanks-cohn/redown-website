@@ -50,3 +50,6 @@ For supported remote saves, REDOWN sends files to the user's own cloud storage w
 The gallery contains **illustrative product interface concepts**. The public site expressly labels these concepts. Google Drive support is **not claimed to be released**.
 
 Last updated November 1, 2026.
+
+## December 7 approval preparation
+Updated the public copy for development integrations, single purpose, privacy/Limited Use, permission disclosures, user-directed workflows and reviewer walkthrough. Source reference: Click2Cloud graft/1.0.12, manifest 3.35.12, src/basic/lib/auth.js. Earlier roadmap language is superseded by the current testing status. Before submission: confirm exact shipped permissions and actual data handling/retention, verify domain and approved support email, obtain real consent/save/revoke recordings, and ensure the consent screen and store listing use the same privacy URL. Google OAuth branding, Microsoft publisher verification and Chrome Web Store review remain separate processes. Broad HTTP/HTTPS, webNavigation, content scripts and optional native messaging need necessity review. No approval claimed. Do not publish credentials. Public support contact still needs owner-approved private channel. Keep Microsoft identity association file unchanged.

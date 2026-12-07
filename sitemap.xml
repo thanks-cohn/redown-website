@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://redown-website.pages.dev/</loc></url>
-  <url><loc>https://redown-website.pages.dev/privacy.html</loc></url>
-  <url><loc>https://redown-website.pages.dev/support.html</loc></url>
-  <url><loc>https://redown-website.pages.dev/review.html</loc></url>
+  <url><loc>https://redown.online/</loc></url>
+  <url><loc>https://redown.online/privacy.html</loc></url>
+  <url><loc>https://redown.online/support.html</loc></url>
+  <url><loc>https://redown.online/review.html</loc></url>
+  <url><loc>https://redown.online/terms.html</loc></url>
 </urlset>
