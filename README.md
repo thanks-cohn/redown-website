@@ -9,7 +9,7 @@ This repository contains the static public website only. The proprietary browser
 ## Public pages
 
 - Home: product identity and user-directed purpose
-- Features: Mainstream (Google Drive, OneDrive, Dropbox), Cloudflare R2 and Local
+- Features: Google Drive, OneDrive, Dropbox, Cloudflare R2 and Local; the first three share one mainstream feature panel
 - Privacy Policy: data handling, permissions, retention, deletion and Limited Use
 - Terms: responsible use
 - Support: assistance and public documentation repository
@@ -43,3 +43,6 @@ Water Lilies (Art Institute of Chicago artwork 16568) and Trompe-l'Oeil Still Li
 
 ## Consolidated Features navigation
 Three tabs; mainstream shared capabilities appear once with distinct provider authorization notes. Old provider hash links select Mainstream and scroll to the provider. Cloudflare's seven section anchor links retain the Cloudflare tab instead of resetting it. All 67 Cloudflare entries unchanged. Feature stylesheet and script versioned together. Browser and deployment acceptance remain open.
+
+## Direct provider tabs
+Five named tabs are visible to customers and reviewers. Google Drive, OneDrive and Dropbox each select the same consolidated mainstream panel, with the clicked provider indicated as active; direct provider hash links remain valid. Cloudflare and Local retain independent panels. Existing #mainstream links resolve to Google Drive; Cloudflare subsection hashes remain in the Cloudflare panel. No duplicated features or change to permissions copy. Static inspection only; browser acceptance open.
