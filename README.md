@@ -52,3 +52,6 @@ Google Drive, OneDrive and Dropbox retain direct top tabs and hash links. Each s
 
 ## Features visual finish
 Scoped graphite editorial finish for Features only; five named tabs, individual provider introductions and identical shared workflows, seven R2 groups and all 67 entries preserved. Versioned stylesheet, bounded typography and responsive 5/3/2-column tab layout; R2 catalog changes to a section-led editorial grid. No new images, dependencies, policy changes or JavaScript changes. Browser rendering and live deployment not verified.
+
+## Straight2Cloud and Click2Local
+First Features tab and homepage emphasis. Local operation on fresh setup requires no cloud sign-in. Basic providers prepare/reuse ReDown Folder; first eligible verified destination can establish an untouched screenshot default. Eligible folder-unavailable saves may use same-provider General Cloud. Distinguish browser-assisted saves from supported Cloudflare True Remote transport. Source reviewed; installed end-to-end and deployment acceptance remain open. No extension code or permission changes. All 67 R2 capabilities retained.
