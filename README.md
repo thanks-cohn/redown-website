@@ -34,3 +34,6 @@ Website changes do not grant approval. No verified domain, email, publisher badg
 
 ## Deployment consistency
 The new homepage had been served with stale CSS in an owner screenshot. Use a new immutable stylesheet/script filename when modifying layout and markup together. Preserve older asset filenames for cached HTML. Explicit SVG width/height bounds protect against unstyled oversized artwork. Verify exact public CSS/HTML revision and real desktop/mobile rendering before acceptance.
+
+## Artwork
+Water Lilies (Art Institute of Chicago artwork 16568) and Trompe-l'Oeil Still Life with a Flower Garland and a Curtain (artwork 66042) are marked is_public_domain=true in the museum API. The page uses sized museum IIIF image URLs, with no-referrer and attribution links. Only the museum host is added to img-src; scripts remain self-only. Images are remotely hosted, not self-hosted, and the privacy policy discloses the request. The document tile is a local original illustration. Actual image decoding and live responsive layout require browser verification.
