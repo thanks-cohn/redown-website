@@ -55,3 +55,6 @@ Scoped graphite editorial finish for Features only; five named tabs, individual 
 
 ## Straight2Cloud and Click2Local
 First Features tab and homepage emphasis. Local operation on fresh setup requires no cloud sign-in. Basic providers prepare/reuse ReDown Folder; first eligible verified destination can establish an untouched screenshot default. Eligible folder-unavailable saves may use same-provider General Cloud. Distinguish browser-assisted saves from supported Cloudflare True Remote transport. Source reviewed; installed end-to-end and deployment acceptance remain open. No extension code or permission changes. All 67 R2 capabilities retained.
+
+## True Remote presentation
+A dedicated True Remote tab immediately after Straight2Cloud, plus homepage callout. Explains the direct source-to-R2 transfer and benefits for supported remote web-file saves, without claiming all ReDown operations avoid device use. Explicitly distinguishes screenshots, local uploads, previews and other browser-assisted paths. Existing 67 Cloudflare entries and provider introductions preserved. No extension changes. Versioned CSS and unchanged generic tab controller. Live deployment and rendering remain unverified.
