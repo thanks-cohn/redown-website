@@ -49,3 +49,6 @@ Five named tabs are visible to customers and reviewers. Google Drive, OneDrive a
 
 ## Provider-specific introductions
 Google Drive, OneDrive and Dropbox retain direct top tabs and hash links. Each selects its own title and purpose/authorization paragraph above one unchanged shared feature catalog. Without JavaScript, all three introductions and feature sections remain readable. Cloudflare and Local remain unchanged. Versioned Features CSS and navigation script updated together; installed browser rendering and deployment remain to be checked.
+
+## Features visual finish
+Scoped graphite editorial finish for Features only; five named tabs, individual provider introductions and identical shared workflows, seven R2 groups and all 67 entries preserved. Versioned stylesheet, bounded typography and responsive 5/3/2-column tab layout; R2 catalog changes to a section-led editorial grid. No new images, dependencies, policy changes or JavaScript changes. Browser rendering and live deployment not verified.
