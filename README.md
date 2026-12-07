@@ -46,3 +46,6 @@ Three tabs; mainstream shared capabilities appear once with distinct provider au
 
 ## Direct provider tabs
 Five named tabs are visible to customers and reviewers. Google Drive, OneDrive and Dropbox each select the same consolidated mainstream panel, with the clicked provider indicated as active; direct provider hash links remain valid. Cloudflare and Local retain independent panels. Existing #mainstream links resolve to Google Drive; Cloudflare subsection hashes remain in the Cloudflare panel. No duplicated features or change to permissions copy. Static inspection only; browser acceptance open.
+
+## Provider-specific introductions
+Google Drive, OneDrive and Dropbox retain direct top tabs and hash links. Each selects its own title and purpose/authorization paragraph above one unchanged shared feature catalog. Without JavaScript, all three introductions and feature sections remain readable. Cloudflare and Local remain unchanged. Versioned Features CSS and navigation script updated together; installed browser rendering and deployment remain to be checked.
