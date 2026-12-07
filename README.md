@@ -37,3 +37,6 @@ The new homepage had been served with stale CSS in an owner screenshot. Use a ne
 
 ## Artwork
 Water Lilies (Art Institute of Chicago artwork 16568) and Trompe-l'Oeil Still Life with a Flower Garland and a Curtain (artwork 66042) are marked is_public_domain=true in the museum API. The page uses sized museum IIIF image URLs, with no-referrer and attribution links. Only the museum host is added to img-src; scripts remain self-only. Images are remotely hosted, not self-hosted, and the privacy policy discloses the request. The document tile is a local original illustration. Actual image decoding and live responsive layout require browser verification.
+
+## Cloudflare feature catalog
+67 customer-facing capabilities in seven sections, scoped to the Cloudflare tab. Source-reviewed against current development product controls, typed API and Campaign 007 controlled evidence. No source code, internal links or operational implementation details are published. Explicit caveats for public URLs (bucket-level public access, domain association vs anonymous reachability), provider fees, permission gates, development status and unsupported private remote sources. Installed/live acceptance remains open. Other provider tabs unchanged. New versioned stylesheet applies to Features page only.
