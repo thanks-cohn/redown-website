@@ -9,7 +9,7 @@ This repository contains the static public website only. The proprietary browser
 ## Public pages
 
 - Home: product identity and user-directed purpose
-- Features: separate tabs for Google Drive, OneDrive, Dropbox, Cloudflare R2 and Local
+- Features: Mainstream (Google Drive, OneDrive, Dropbox), Cloudflare R2 and Local
 - Privacy Policy: data handling, permissions, retention, deletion and Limited Use
 - Terms: responsible use
 - Support: assistance and public documentation repository
@@ -40,3 +40,6 @@ Water Lilies (Art Institute of Chicago artwork 16568) and Trompe-l'Oeil Still Li
 
 ## Cloudflare feature catalog
 67 customer-facing capabilities in seven sections, scoped to the Cloudflare tab. Source-reviewed against current development product controls, typed API and Campaign 007 controlled evidence. No source code, internal links or operational implementation details are published. Explicit caveats for public URLs (bucket-level public access, domain association vs anonymous reachability), provider fees, permission gates, development status and unsupported private remote sources. Installed/live acceptance remains open. Other provider tabs unchanged. New versioned stylesheet applies to Features page only.
+
+## Consolidated Features navigation
+Three tabs; mainstream shared capabilities appear once with distinct provider authorization notes. Old provider hash links select Mainstream and scroll to the provider. Cloudflare's seven section anchor links retain the Cloudflare tab instead of resetting it. All 67 Cloudflare entries unchanged. Feature stylesheet and script versioned together. Browser and deployment acceptance remain open.
