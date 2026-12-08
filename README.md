@@ -64,3 +64,6 @@ Straight2Cloud and True Remote are direct first-level header links on all six pu
 
 ## Site-wide premium finish
 Shared additive stylesheet across six public pages, with consistent graphite palette, typography, navigation, readable legal/support pages, restrained brand accents and responsive spacing. Existing page-specific styles, all content, provider tabs, product navigation, artwork and permission disclosures preserved. No published price, payment flow, endorsements, urgency claims or new dependencies. Source-only validation; deployed browser rendering remains unverified.
+
+## Consistent feature landing anchor
+All seven feature tabs, direct provider links and product header links on Features align to #feature-start with an 18px gap below the measured sticky header. R2 subsection links align to their own section instead. Tab clicks use pushState, and hash navigation restores the selected panel. True Remote hero now uses the same heading and three-box route layout as Straight2Cloud. Existing provider content unchanged. Source checks only; browser rendering and deployed scroll position not verified.
