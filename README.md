@@ -58,3 +58,6 @@ First Features tab and homepage emphasis. Local operation on fresh setup require
 
 ## True Remote presentation
 A dedicated True Remote tab immediately after Straight2Cloud, plus homepage callout. Explains the direct source-to-R2 transfer and benefits for supported remote web-file saves, without claiming all ReDown operations avoid device use. Explicitly distinguishes screenshots, local uploads, previews and other browser-assisted paths. Existing 67 Cloudflare entries and provider introductions preserved. No extension changes. Versioned CSS and unchanged generic tab controller. Live deployment and rendering remain unverified.
+
+## Top navigation
+Straight2Cloud and True Remote are direct first-level header links on all six public pages. Their existing feature panels and all provider content remain unchanged. Versioned CSS adds responsive header handling. Browser and deployment acceptance not verified.
