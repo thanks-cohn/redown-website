@@ -61,3 +61,6 @@ A dedicated True Remote tab immediately after Straight2Cloud, plus homepage call
 
 ## Top navigation
 Straight2Cloud and True Remote are direct first-level header links on all six public pages. Their existing feature panels and all provider content remain unchanged. Versioned CSS adds responsive header handling. Browser and deployment acceptance not verified.
+
+## Site-wide premium finish
+Shared additive stylesheet across six public pages, with consistent graphite palette, typography, navigation, readable legal/support pages, restrained brand accents and responsive spacing. Existing page-specific styles, all content, provider tabs, product navigation, artwork and permission disclosures preserved. No published price, payment flow, endorsements, urgency claims or new dependencies. Source-only validation; deployed browser rendering remains unverified.
