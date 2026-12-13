@@ -1,19 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="330" height="205" viewBox="0 0 330 205">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="330" viewBox="0 0 540 330">
 <defs>
 <g id="retro-cloud" transform="translate(-10 -23)" fill="none" stroke-linejoin="round" stroke-linecap="round">
 <path d="M26 137H18V125H10V109H18V97H30V85H46V65H58V53H78V37H90V29H118V37H134V49H150V57H170V69H182V89H202V101H214V125H202V137H190V149H38V141H26Z" stroke="#dcb5d7" stroke-width="1.1" vector-effect="non-scaling-stroke"/>
 <path d="M32 129H24V117H16V103H24V91H36V79H52V59H64V47H84V31H96V23H124V31H140V43H156V51H176V63H188V83H208V95H220V119H208V131H196V143H44V135H32Z" stroke="#c894ba" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
 </g>
 <g id="retro-small" transform="translate(-171 -12)" fill="none"><path d="M171 28V20H179V12H195V20H207V28H215V36H171Z" stroke="#c894ba" stroke-width="1.1" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></g>
+
+<!-- Distinct stepped silhouettes, sharing the original 16-bit visual language. -->
+<path id="retro-wide" d="M0 30V22H8V14H20V8H32V0H48V8H56V14H68V8H80V14H92V22H104V30H112V42H104V50H8V42H0Z"/>
+<path id="retro-tall" d="M0 52V40H8V28H20V16H32V8H44V0H60V8H72V20H80V32H92V44H100V56H92V64H8V60H0Z"/>
+<path id="retro-double" d="M0 30V22H8V14H16V6H32V14H40V22H48V14H56V0H72V8H84V20H92V30H100V42H92V50H8V42H0Z"/>
+<path id="retro-wisp" d="M0 18V12H8V6H16V0H30V6H38V12H48V18H56V26H48V32H8V26H0Z"/>
 </defs>
-<g>
-<use href="#retro-cloud" transform="translate(12 12) scale(.27)" opacity=".57"/>
-<use href="#retro-small" transform="translate(128 27) scale(.72)" opacity=".51"/>
-<use href="#retro-cloud" transform="translate(239 10) scale(.34)" opacity=".65"/>
-<use href="#retro-cloud" transform="translate(68 88) scale(.22)" opacity=".54"/>
-<use href="#retro-cloud" transform="translate(177 93) scale(.29)" opacity=".61"/>
-<use href="#retro-small" transform="translate(292 111) scale(.55)" opacity=".55"/>
-<use href="#retro-small" transform="translate(12 170) scale(.81)" opacity=".53"/>
-<use href="#retro-cloud" transform="translate(123 161) scale(.23)" opacity=".59"/>
-<use href="#retro-cloud" transform="translate(252 165) scale(.23)" opacity=".51"/>
-</g></svg>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+  <use href="#retro-cloud" transform="translate(18 16) scale(0.34)" opacity="0.68" stroke="#c894ba" />
+  <use href="#retro-wisp" transform="translate(143 34) scale(0.59)" opacity="0.57" stroke="#bda1d5" />
+  <use href="#retro-wide" transform="translate(245 10) scale(0.7)" opacity="0.69" stroke="#c894ba" />
+  <use href="#retro-tall" transform="translate(426 26) scale(0.47)" opacity="0.62" stroke="#c1a0d8" />
+  <use href="#retro-double" transform="translate(75 100) scale(0.56)" opacity="0.62" stroke="#c1a0d8" />
+  <use href="#retro-small" transform="translate(207 102) scale(0.64)" opacity="0.56" stroke="#c894ba" />
+  <use href="#retro-cloud" transform="translate(344 105) scale(0.44)" opacity="0.67" stroke="#c894ba" />
+  <use href="#retro-wisp" transform="translate(481 145) scale(0.65)" opacity="0.52" stroke="#c894ba" />
+  <use href="#retro-wide" transform="translate(6 198) scale(0.72)" opacity="0.61" stroke="#c894ba" />
+  <use href="#retro-tall" transform="translate(170 194) scale(0.59)" opacity="0.65" stroke="#c1a0d8" />
+  <use href="#retro-double" transform="translate(292 220) scale(0.76)" opacity="0.64" stroke="#c894ba" />
+  <use href="#retro-small" transform="translate(443 222) scale(0.85)" opacity="0.57" stroke="#c894ba" />
+  <use href="#retro-wisp" transform="translate(107 269) scale(0.67)" opacity="0.59" stroke="#c1a0d8" />
+  <use href="#retro-cloud" transform="translate(391 273) scale(0.31)" opacity="0.61" stroke="#c894ba" />
+</g>
+</svg>
