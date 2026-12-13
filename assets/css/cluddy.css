@@ -41,3 +41,41 @@
   .cluddy-hero img { max-width: 132px; }
   .cluddy-hero figcaption { font-size: 10px; }
 }
+
+/* Original mascot artwork, used as small editorial accents. */
+.cluddy-step {
+  display: block;
+  width: clamp(64px, 7vw, 94px);
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border-radius: 7px;
+  flex: none;
+}
+.premium-step .step-top { min-height: 64px; gap: 12px; margin-bottom: 18px; align-items: center; }
+.cluddy-creative {
+  display: block;
+  width: 114px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 9px;
+  margin: 14px 0 0;
+}
+.document-hero.cluddy-support-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 132px;
+  align-items: center;
+  gap: 24px;
+}
+.cluddy-support {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 9px;
+}
+@media (max-width: 600px) {
+  .premium-step .step-top { min-height: 48px; margin-bottom: 12px; }
+  .cluddy-step { width: 72px; }
+  .cluddy-creative { width: 86px; }
+  .document-hero.cluddy-support-hero { grid-template-columns: minmax(0, 1fr) 76px; gap: 12px; }
+}
