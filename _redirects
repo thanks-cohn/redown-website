@@ -1,0 +1,25 @@
+# Preserve older cached HTML asset URLs.
+/app.js /archive/js/app.js 302
+/favicon.svg /archive/images/favicon.svg 302
+/polish.css /archive/css/polish.css 302
+/redown-feature-tabs-20261207-07.js /archive/js/redown-feature-tabs-20261207-07.js 302
+/redown-feature-tabs-20261207-08.js /archive/js/redown-feature-tabs-20261207-08.js 302
+/redown-feature-tabs-20261207-09.js /archive/js/redown-feature-tabs-20261207-09.js 302
+/redown-feature-tabs-20261208-15.js /archive/js/redown-feature-tabs-20261208-15.js 302
+/redown-features-20261207-06.css /archive/css/redown-features-20261207-06.css 302
+/redown-features-20261207-07.css /archive/css/redown-features-20261207-07.css 302
+/redown-features-20261207-09.css /archive/css/redown-features-20261207-09.css 302
+/redown-features-20261207-10.css /archive/css/redown-features-20261207-10.css 302
+/redown-features-20261207-11.css /archive/css/redown-features-20261207-11.css 302
+/redown-features-20261207-12.css /archive/css/redown-features-20261207-12.css 302
+/redown-features-20261207-13.css /archive/css/redown-features-20261207-13.css 302
+/redown-features-finish-20261208-15.css /archive/css/redown-features-finish-20261208-15.css 302
+/redown-finish-20261207-14.css /assets/css/shared.css 302
+/redown-layout-20261207-04.css /archive/css/redown-layout-20261207-04.css 302
+/redown-layout-20261207-05.css /archive/css/redown-layout-20261207-05.css 302
+/redown-layout-20261207-11.css /archive/css/redown-layout-20261207-11.css 302
+/redown-layout-20261207-12.css /archive/css/redown-layout-20261207-12.css 302
+/redown-layout-20261207-13.css /assets/css/home.css 302
+/redown-navigation-20261207-04.js /assets/js/navigation.js 302
+/redown-policy-20261207-13.css /assets/css/documents.css 302
+/styles.css /archive/css/styles.css 302
