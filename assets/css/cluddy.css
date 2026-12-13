@@ -260,15 +260,15 @@ html { scroll-padding-top:calc(var(--redown-header-height,72px) + 16px); }
   content:"";
   position:absolute; inset:0;
   border-radius:inherit;
-  background-image:url("/assets/artwork/welcome-cloud-pattern.svg?v=snes-variety");
-  background-size:540px 330px;
+  background-image:url("/assets/artwork/welcome-cloud-pattern.svg?v=snes-sprites");
+  background-size:730px 390px;
   background-repeat:repeat;
   background-position:12px 2px;
   opacity:.82;
   pointer-events:none; z-index:-1;
 }
 @media(max-width:650px) {
-  .premium-home .premium-hero::before { background-size:420px 257px; }
+  .premium-home .premium-hero::before { background-size:530px 283px; }
 }
 @media(forced-colors:active) {
   .premium-home .premium-hero::before { display:none; }
