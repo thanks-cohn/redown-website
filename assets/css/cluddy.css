@@ -1,1 +1,43 @@
-.premium-hero .cluddy-hero{margin:0;min-width:0;text-align:center;align-self:center}.cluddy-hero img{display:block;width:100%;height:auto;max-width:620px;margin:0 auto;border-radius:18px;box-shadow:0 16px 48px #0005}.cluddy-hero figcaption{margin:12px 0 0;font-size:13px;letter-spacing:.035em;color:#c1c7d2}.cluddy-hero figcaption strong{color:#f5f5fa}.premium-home section[id]{scroll-margin-top:85px}@media(max-width:700px){.cluddy-hero img{max-width:440px}.cluddy-hero figcaption{margin-top:8px}}
+/* Cluddy is a small editorial companion, not the hero's primary subject. */
+.premium-home .premium-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 240px);
+  gap: clamp(24px, 5vw, 72px);
+}
+.premium-hero .hero-copy { min-width: 0; }
+.premium-hero h1 { text-wrap: initial; }
+.premium-hero .premium-lead { max-width: 690px; }
+.premium-hero .cluddy-hero {
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  max-width: 220px;
+  justify-self: end;
+  align-self: center;
+  text-align: center;
+}
+.cluddy-hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 210px;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+.cluddy-hero figcaption {
+  margin: 9px 0 0;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: .025em;
+  color: #c1c7d2;
+}
+.cluddy-hero figcaption strong { color: #f5f5fa; }
+.premium-home section[id] { scroll-margin-top: 85px; }
+@media (max-width: 850px) {
+  .premium-home .premium-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 150px); gap: 24px; }
+}
+@media (max-width: 600px) {
+  .premium-home .premium-hero { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .premium-hero .cluddy-hero { max-width: 144px; justify-self: end; }
+  .cluddy-hero img { max-width: 132px; }
+  .cluddy-hero figcaption { font-size: 10px; }
+}
