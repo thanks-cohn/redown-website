@@ -1,16 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="330" height="205" viewBox="0 0 330 205">
-  <defs>
-    <path id="cloud" d="M12 38C5 38 2 33 2 27C2 21 7 17 13 17H17C18 10 23 6 30 6C36 6 41 10 43 15C46 12 50 11 54 12C60 13 63 18 63 23C70 23 74 27 74 32C74 36 70 38 65 38Z"/>
-  </defs>
-  <g fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <use href="#cloud" transform="translate(10 13) scale(.74)" stroke="#d5aac8" opacity=".48"/>
-    <use href="#cloud" transform="translate(124 26) scale(.44)" stroke="#cba4de" opacity=".55"/>
-    <use href="#cloud" transform="translate(231 8) scale(.90)" stroke="#d7a2c1" opacity=".66"/>
-    <use href="#cloud" transform="translate(64 97) scale(.51)" stroke="#d6a8c7" opacity=".50"/>
-    <use href="#cloud" transform="translate(184 102) scale(.81)" stroke="#cba6dd" opacity=".63"/>
-    <use href="#cloud" transform="translate(286 111) scale(.43)" stroke="#d7a2c1" opacity=".54"/>
-    <use href="#cloud" transform="translate(7 159) scale(.67)" stroke="#cba6dd" opacity=".56"/>
-    <use href="#cloud" transform="translate(129 173) scale(.55)" stroke="#d5aac8" opacity=".57"/>
-    <use href="#cloud" transform="translate(251 173) scale(.62)" stroke="#d5aac8" opacity=".45"/>
-  </g>
-</svg>
+<defs>
+<g id="retro-cloud" transform="translate(-10 -23)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M26 137H18V125H10V109H18V97H30V85H46V65H58V53H78V37H90V29H118V37H134V49H150V57H170V69H182V89H202V101H214V125H202V137H190V149H38V141H26Z" stroke="#dcb5d7" stroke-width="1.1" vector-effect="non-scaling-stroke"/>
+<path d="M32 129H24V117H16V103H24V91H36V79H52V59H64V47H84V31H96V23H124V31H140V43H156V51H176V63H188V83H208V95H220V119H208V131H196V143H44V135H32Z" stroke="#c894ba" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+</g>
+<g id="retro-small" transform="translate(-171 -12)" fill="none"><path d="M171 28V20H179V12H195V20H207V28H215V36H171Z" stroke="#c894ba" stroke-width="1.1" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></g>
+</defs>
+<g>
+<use href="#retro-cloud" transform="translate(12 12) scale(.27)" opacity=".57"/>
+<use href="#retro-small" transform="translate(128 27) scale(.72)" opacity=".51"/>
+<use href="#retro-cloud" transform="translate(239 10) scale(.34)" opacity=".65"/>
+<use href="#retro-cloud" transform="translate(68 88) scale(.22)" opacity=".54"/>
+<use href="#retro-cloud" transform="translate(177 93) scale(.29)" opacity=".61"/>
+<use href="#retro-small" transform="translate(292 111) scale(.55)" opacity=".55"/>
+<use href="#retro-small" transform="translate(12 170) scale(.81)" opacity=".53"/>
+<use href="#retro-cloud" transform="translate(123 161) scale(.23)" opacity=".59"/>
+<use href="#retro-cloud" transform="translate(252 165) scale(.23)" opacity=".51"/>
+</g></svg>
