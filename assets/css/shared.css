@@ -68,3 +68,47 @@ body,.features-document{background:#111318;color:var(--ink);--muted:#bdc3ce;--bo
 @media(max-width:600px){.premium-home,.features-document .feature-page{padding-inline:20px}.premium-hero{padding-block:48px;gap:30px}.premium-hero h1{font-size:clamp(2.4rem,8vw,3.5rem)}.document-hero,.document-content{width:calc(100% - 40px)}.document-content h2{font-size:22px}.document-content .notice{padding:16px}.features-document .feature-panel-title,.features-document .provider-intro{padding:22px}.site-footer{padding-inline:20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media(forced-colors:active){.site-header .brand-mark,.premium-hero .btn-primary,.premium-provider,.features-document .premium-tabs a[aria-selected=true],.features-document .feature-panel-title,.features-document .provider-intro{border:1px solid CanvasText}.features-document .premium-tabs a[aria-selected=true]{outline:2px solid Highlight}}
+
+/* Strawberry milk — shared kawaii palette, including readable policy pages. */
+:root {
+  color-scheme: light;
+  --bg:#fff5f8; --ink:#392239; --muted:#684d63; --muted2:#775c70;
+  --border:#eac9d8; --card:#fffafd; --red:#b92c63; --red2:#9c2453;
+  --pink:#b92c63; --cream:#fffcf6; --lavender:#f0e7fb;
+}
+html,body,.features-document { background:var(--bg); color:var(--ink); }
+body,.features-document { --muted:#684d63; --border:#eac9d8; }
+::selection { background:#f4b9d1; color:#392239; }
+:focus-visible { outline:3px solid #a42b6a; outline-offset:4px; }
+.site-header { background:#fff9fc; border-bottom:1px solid #eac9d8; box-shadow:0 4px 22px #ac4c7810; }
+.site-header .brand { color:#392239; }
+.site-header .nav-links,.site-header .nav-links>a,.site-header .nav-links .product-nav,.site-header .nav-links .product-nav-remote { color:#67435f; }
+.site-header .nav-links>a:hover { color:#a42b6a; }
+.site-header .menu-toggle { background:#fff0f6; border-color:#e7b9cf; }
+.site-header .menu-toggle span { background:#784263; }
+.premium-home .editorial-kicker,.document-hero .kicker { color:#a13569; }
+.editorial-kicker span { background:#c95b8b; }
+.premium-hero h1 em,.features-document .feature-intro h1 em { color:#b12f6b; }
+.premium-hero .btn-primary,.btn-primary { color:#fff; background:#b92c63; border:1px solid #a72c5b; box-shadow:0 5px 0 #8d244d; border-radius:14px; }
+.premium-hero .btn-primary:hover,.btn-primary:hover { background:#a32658; }
+.premium-hero .text-link,.premium-section .text-link,.true-start .text-link { color:#9b285b; }
+.hero-footnote { color:#77516a; }
+.site-footer { background:#f9e5ef; border-top:1px solid #e9c4d6; }
+.footer-bottom,.footer-bottom a { color:#65465d; }
+.site-footer a:hover { color:#9b285b; }
+.document-page { background:var(--bg); }
+.document-hero { border-color:var(--border); }
+.document-hero h1,.document-content h2,.document-content h3 { color:var(--ink); }
+.document-hero p,.document-content,.document-content p,.document-content li,.document-content td { color:#5d4458; }
+.document-content a { color:#92234f; }
+.document-content a:hover { color:#692041; }
+.document-content .notice,.document-content .support-card { color:#5d4458; background:#fffafd; border-color:#e2b9cf; }
+.document-content .notice { border-left-color:#ba477c; }
+.document-content th { background:#f1dcec; color:#392239; }
+.document-content td { background:#fffafd; }
+.document-content th,.document-content td { border-color:#eac9d8; }
+.document-content code { background:#f0e4f5; color:#653256; }
+.document-content .doc-btn { color:#fff; background:#a52c62; border-color:#962552; }
+@media(max-width:1050px) {
+  .site-header .nav-links { background:#fff9fc; border-color:#eac9d8; }
+}
