@@ -240,14 +240,21 @@ html { scroll-padding-top:calc(var(--redown-header-height,72px) + 16px); }
   .premium-home .premium-step .cluddy-step { width:72px; }
 }
 
-/* Support only: white backing matches the original mascot PNG. */
+/* Support only: full-width white welcome row, aligned with the document content. */
 .document-hero.cluddy-support-hero {
+  box-sizing:border-box;
+  width:100%;
+  max-width:none;
   background:#ffffff;
-  border:1px solid #eac9d8;
-  border-radius:24px;
-  padding:clamp(24px,4vw,42px);
-  margin-top:clamp(24px,4vw,42px);
-  box-shadow:0 8px 28px #9c39680a;
+  border:0;
+  border-bottom:1px solid #eac9d8;
+  border-radius:0;
+  padding:clamp(28px,5vw,58px) max(24px,calc((100% - 880px)/2));
+  margin:0;
+  box-shadow:none;
+}
+@media(max-width:650px) {
+  .document-hero.cluddy-support-hero { padding-inline:20px; }
 }
 .document-hero.cluddy-support-hero .cluddy-support { background:#ffffff; }
 .document-hero.cluddy-support-hero p { margin-bottom:0; }
