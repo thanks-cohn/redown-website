@@ -30,6 +30,21 @@
         target.scrollIntoView({block:"start", behavior:"instant"});
       }
     };
+    // Handle same-page section links explicitly, including repeat clicks.
+    document.addEventListener("click", event => {
+      if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest?.("a[href]");
+      if (!link || link.hasAttribute("download") || (link.target && link.target !== "_self")) return;
+      const url = new URL(link.href, location.href);
+      if (url.origin !== location.origin || url.pathname !== location.pathname || !url.hash) return;
+      const target = document.getElementById(url.hash.slice(1));
+      if (!isHomeAnchor(target)) return;
+      event.preventDefault();
+      if (location.hash !== url.hash) history.pushState(null, "", location.pathname + location.search + url.hash);
+      syncHeader();
+      target.scrollIntoView({block:"start", behavior:matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"});
+    });
+    window.addEventListener("hashchange", alignInitialHash);
     if (isHomeAnchor(getTarget())) {
       if (document.readyState === "complete") alignInitialHash();
       else window.addEventListener("load", alignInitialHash, {once:true});
