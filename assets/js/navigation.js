@@ -13,6 +13,28 @@
       menuButton.setAttribute("aria-label", "Open navigation");
     }));
   }
+
+  // One measured sticky-header reference for native anchor navigation.
+  const header = document.querySelector(".site-header");
+  if (header) {
+    const syncHeader = () => document.documentElement.style.setProperty("--redown-header-height", Math.ceil(header.getBoundingClientRect().height) + "px");
+    syncHeader();
+    if ("ResizeObserver" in window) new ResizeObserver(syncHeader).observe(header);
+    else window.addEventListener("resize", syncHeader, {passive:true});
+    const isHomeAnchor = target => target && target.matches(".premium-home section[id]");
+    const getTarget = () => document.getElementById(location.hash.slice(1));
+    const alignInitialHash = () => {
+      const target = getTarget();
+      if (isHomeAnchor(target)) {
+        syncHeader();
+        target.scrollIntoView({block:"start", behavior:"instant"});
+      }
+    };
+    if (isHomeAnchor(getTarget())) {
+      if (document.readyState === "complete") alignInitialHash();
+      else window.addEventListener("load", alignInitialHash, {once:true});
+    }
+  }
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
   const tabs = [...document.querySelectorAll('[data-tab]')];
