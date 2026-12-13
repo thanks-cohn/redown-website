@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="205" viewBox="0 0 330 205">
+  <defs>
+    <path id="cloud" d="M12 38C5 38 2 33 2 27C2 21 7 17 13 17H17C18 10 23 6 30 6C36 6 41 10 43 15C46 12 50 11 54 12C60 13 63 18 63 23C70 23 74 27 74 32C74 36 70 38 65 38Z"/>
+  </defs>
+  <g fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#cloud" transform="translate(10 13) scale(.74)" stroke="#d5aac8" opacity=".48"/>
+    <use href="#cloud" transform="translate(124 26) scale(.44)" stroke="#cba4de" opacity=".55"/>
+    <use href="#cloud" transform="translate(231 8) scale(.90)" stroke="#d7a2c1" opacity=".66"/>
+    <use href="#cloud" transform="translate(64 97) scale(.51)" stroke="#d6a8c7" opacity=".50"/>
+    <use href="#cloud" transform="translate(184 102) scale(.81)" stroke="#cba6dd" opacity=".63"/>
+    <use href="#cloud" transform="translate(286 111) scale(.43)" stroke="#d7a2c1" opacity=".54"/>
+    <use href="#cloud" transform="translate(7 159) scale(.67)" stroke="#cba6dd" opacity=".56"/>
+    <use href="#cloud" transform="translate(129 173) scale(.55)" stroke="#d5aac8" opacity=".57"/>
+    <use href="#cloud" transform="translate(251 173) scale(.62)" stroke="#d5aac8" opacity=".45"/>
+  </g>
+</svg>
