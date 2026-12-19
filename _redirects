@@ -1,3 +1,4 @@
+/stenks /stenks/ 301
 # Preserve older cached HTML asset URLs.
 /app.js /archive/js/app.js 302
 /favicon.svg /archive/images/favicon.svg 302
